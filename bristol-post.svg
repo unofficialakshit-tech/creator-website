@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 76" role="img" aria-labelledby="title">
+  <title id="title">Bristol Post</title>
+  <text x="8" y="28" fill="#174c91" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="700">Bristol</text>
+  <g fill="#d52b39"><path d="M137 10l3.4 7h7.5l-6 4.5 2.2 7.2-7.1-4.3-7.1 4.3 2.2-7.2-6-4.5h7.5z"/><path d="M158 10l3.4 7h7.5l-6 4.5 2.2 7.2-7.1-4.3-7.1 4.3 2.2-7.2-6-4.5h7.5z"/><path d="M179 10l3.4 7h7.5l-6 4.5 2.2 7.2-7.1-4.3-7.1 4.3 2.2-7.2-6-4.5h7.5z"/></g>
+  <text x="8" y="72" fill="#174c91" font-family="Arial, Helvetica, sans-serif" font-size="57" font-weight="900" letter-spacing="-3">POST</text>
+</svg>
